@@ -6,6 +6,7 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -125,8 +126,14 @@ export default {
       totalValue: 'Total Value',
       status: 'Status',
       expectedDelivery: 'Expected Delivery',
-      actualDelivery: 'Actual Delivery'
-    }
+      actualDelivery: 'Actual Delivery',
+      leadTime: 'Lead Time',
+      budget: 'Budget'
+    },
+    submittedOrders: 'Submitted Orders',
+    submittedOrdersDescription: 'Restocking orders placed from the Restocking tab',
+    noSubmittedOrders: 'No restocking orders submitted yet',
+    leadTimeDays: '{days} days'
   },
 
   // Finance/Spending
@@ -185,6 +192,35 @@ export default {
       change: 'Change',
       trend: 'Trend',
       period: 'Period'
+    }
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Set a budget to get prioritized restock recommendations from the demand forecast',
+    budgetLabel: 'Available Budget',
+    allocated: 'Allocated',
+    remaining: 'Remaining',
+    recommendationsTitle: 'Recommended Items',
+    noRecommendations: 'Increase your budget to see restock recommendations',
+    placeOrder: 'Place Order',
+    placingOrder: 'Placing Order...',
+    orderSuccess: 'Restocking order {orderNumber} submitted successfully',
+    orderError: 'Failed to submit restocking order',
+    fullyFunded: 'Fully Funded',
+    partiallyFunded: 'Partially Funded',
+    table: {
+      sku: 'SKU',
+      itemName: 'Item Name',
+      category: 'Category',
+      trend: 'Trend',
+      demandGap: 'Demand Gap',
+      unitCost: 'Unit Cost',
+      quantity: 'Quantity',
+      leadTime: 'Lead Time',
+      lineTotal: 'Line Total',
+      funding: 'Funding'
     }
   },
 
